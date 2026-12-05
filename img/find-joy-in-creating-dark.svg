@@ -25,7 +25,6 @@
 		<use href="#c09" fill="#000"/>
 	</mask>
 </defs>
-<rect id="preview-background" width="73" height="23" fill="#222"/>
 
 <g transform="matrix(1,0,0,1,2,2)">
 	<rect width="19" height="19" mask="url(#symbol)"/>
