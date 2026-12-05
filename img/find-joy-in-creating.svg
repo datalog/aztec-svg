@@ -1,0 +1,67 @@
+<svg viewBox="0 0 73 23" fill="#222" width="730" height="230" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" version="1.1">
+
+<style>@media(prefers-reduced-motion:reduce){.dots{display:none}}</style>
+
+<!-- https://github.com/datalog/aztec-svg -->
+<defs>
+	<path id="c01" d="m16,19h-1v-1h1v-2h2v-1h-3v-1h-3v1h1v1h2v1h-2v-1h-1v-1h-1v-1h-1v2h2v1h1v2h-2v-2h-1v1h-3v-2h-1v1h-1v1h-1v1h-1v-3h-1v1h-1v2h-1v-2h1v-3h3v1h-1v1h1v1h1v-2h3v1h1v-1h-1v-1h-3v-3h-1v-1h-1v-1h1v1h1v-2h-3v2h-2v-2h2v-1h-1v-2h1v-1h-2v-3h3v-1h1v2h-2v2h1v1h1v-1h-1v-1h3v2h1v-2h-1v-1h1v-1h-1v-1h1v1h1v-1h3v1h1v-1h1v1h1v1h1v1h1v1h-1v1h1v-1h1v-1h-1v-2h1v1h1v1h1v2h-2v1h1v6h-1v-3h-1v-1h1v-2h-1v2h-1v-1h-1v2h2v1h-2v2h1v-1h1v1h1v2h1v-1h1v1h-1v1h1v1h-1v1h1v1h-1v-1h-1v1h-1z"/>
+	<path id="c02" d="m13,13v-7h-7v7z"/>
+	<path id="c03" d="m4,13h-2v-1h2z"/>
+	<path id="c04" d="m1,13h-1v-2h1z"/>
+	<path id="c05" d="m12,12h-5v-5h5z"/>
+	<path id="c06" d="m11,11v-3h-3v3z"/>
+	<path id="c07" d="m10,10h-1v-1h1z"/>
+	<path id="c08" d="m5,7v-1h-2v1z"/>
+	<path id="c09" d="m14,5v-2h-1v-1h-1v1h-1v1h-1v-1h-1v-1h1v-1h-1v1h-1v3h1v-1h1v1h2v-2h1v2z"/>
+</defs>
+
+<g transform="matrix(1,0,0,1,2,2)">
+	<use href="#c01"/>
+	<use href="#c02" fill="#fff"/>
+	<use href="#c03"/>
+	<use href="#c04"/>
+	<use href="#c05"/>
+	<use href="#c06" fill="#fff"/>
+	<use href="#c07"/>
+	<use href="#c08" fill="#fff"/>
+	<use href="#c09" fill="#fff"/>
+</g>
+
+<!-- Colored contours. -->
+<g transform="matrix(1,0,0,1,27,2)">
+	<use href="#c01" fill="#82d"/>
+	<use href="#c02" fill="#afe"/>
+	<use href="#c03" fill="#c15"/>
+	<use href="#c04" fill="#07c"/>
+	<use href="#c05" fill="#b40"/>
+	<use href="#c06" fill="#baf"/>
+	<use href="#c07" fill="#172"/>
+	<use href="#c08" fill="#fae"/>
+	<use href="#c09" fill="#daf"/>
+</g>
+
+<!-- The same contours, with dots moving at five modules per second. -->
+<g transform="matrix(1,0,0,1,52,2)" fill="none" stroke-width=".35" stroke-linecap="round" stroke-linejoin="round" shape-rendering="geometricPrecision">
+	<use href="#c01" stroke="#82d"/>
+	<use href="#c02" stroke="#afe"/>
+	<use href="#c03" stroke="#c15"/>
+	<use href="#c04" stroke="#07c"/>
+	<use href="#c05" stroke="#b40"/>
+	<use href="#c06" stroke="#baf"/>
+	<use href="#c07" stroke="#172"/>
+	<use href="#c08" stroke="#fae"/>
+	<use href="#c09" stroke="#daf"/>
+	<g class="dots" fill="#fff" stroke-width=".16">
+		<circle r=".4" stroke="#82d"><animateMotion dur="50s" repeatCount="indefinite"><mpath href="#c01"/></animateMotion></circle>
+		<circle r=".4" fill="#222" stroke="#fff"><animateMotion dur="5.6s" repeatCount="indefinite"><mpath href="#c02"/></animateMotion></circle>
+		<circle r=".4" stroke="#c15"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#c03"/></animateMotion></circle>
+		<circle r=".4" stroke="#07c"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#c04"/></animateMotion></circle>
+		<circle r=".4" stroke="#b40"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#c05"/></animateMotion></circle>
+		<circle r=".4" fill="#222" stroke="#fff"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#c06"/></animateMotion></circle>
+		<circle r=".4" stroke="#172"><animateMotion dur=".8s" repeatCount="indefinite"><mpath href="#c07"/></animateMotion></circle>
+		<circle r=".4" fill="#222" stroke="#fff"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#c08"/></animateMotion></circle>
+		<circle r=".4" fill="#222" stroke="#fff"><animateMotion dur="6.4s" repeatCount="indefinite"><mpath href="#c09"/></animateMotion></circle>
+	</g>
+</g>
+
+</svg>
